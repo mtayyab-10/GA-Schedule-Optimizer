@@ -1,0 +1,20 @@
+=========================================
+Q2: GENETIC ALGORITHM - FINAL RESULTS
+=========================================
+
+1. CONVERGENCE STATISTICS (Across 10 Runs)
+- Best Fitness Achieved : 0.8750
+- Average Fitness       : 0.8550
+- Standard Deviation    : 0.0087
+- Convergence Generation: 40.8 (Average)
+
+2. BEST SCHEDULE METRICS
+- Friend Overlaps       : 9 Shared Classes (S1&S3: 4, S2&S4: 2, S3&S5: 3)
+- Time Preferences Met  : 98% (Score: 0.98)
+- Schedule Compactness  : 94% (Score: 0.94)
+- Hard Penalties        : 0.0 (All constraints satisfied)
+
+3. OPERATOR ANALYSIS
+- Best Crossover: Uniform Crossover performed best, preserving individual course time blocks without destroying the entire schedule.
+- Best Mutation: Section Change mutation was most effective at resolving time conflicts without altering required course loads.
+- Adaptive Mutation: The 30% diversity trigger successfully fired during runs, injecting fresh individuals to prevent premature convergence.
